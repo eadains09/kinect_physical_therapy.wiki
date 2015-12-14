@@ -1,4 +1,4 @@
-Home
+[Home](/eadains09/kinect_physical_therapy/wiki)
 
-API - Reference
-* Controller
+[API - Reference](/eadains09/kinect_physical_therapy/wiki/API)
+* [Controller](/eadains09/kinect_physical_therapy/wiki/Controller)
