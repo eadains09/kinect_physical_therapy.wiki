@@ -21,6 +21,8 @@ Our project uses a Microsoft Kinect to track the patient’s movements and give 
   * Follow the steps described [here](http://lazyfoo.net/tutorials/SDL/01_hello_SDL/windows/msvsnet2010u/index.php) for SDL, Irrlicht and SDL_TTF and the steps described [here](https://electroniclunch.wordpress.com/2013/01/14/kinect-tutorial-c/) for the Kinect. (Could probably follow the steps in the first one for all 4, but I have not tested that theory.) You can start both of these instructions at the part *after* creating the project.
     * This project is using 32 bit binaries meaning you should choose the x86 lib folders when given the option
     * Also the instructions tell you to copy the .dll file either into the project's working directory, or your system directory. In some cases I copied them into the project's working directory and therefore they are in the repository, I would suggest deleting them and adding your own, in case you are working off of a different version.
+      * SDL has 1 .dll file: SDL2.dll
+      * SDL_TTF has 3 .dll files: libfreetype-6, SDL2_ttf, and zlib1
   * Add all the files from the project repository that you cloned earlier
   * Compile and run
 
