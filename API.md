@@ -10,13 +10,13 @@
 * [Button](/eadains09/kinect_physical_therapy/wiki/Button)
 
 ### File IO
-* FileReader
-* FileWriter
+* [FileReader](/eadains09/kinect_physical_therapy/wiki/FileReader)
+* [FileWriter](/eadains09/kinect_physical_therapy/wiki/FileWriter)
 
 ### Bodies
-* Movement - class that contains all frames of an exercise read in from a file
-* QuatFrame - a single frame (25 joints) stored as quaternions
-* BodyFrame - a single frame (25 joints) stored as points
+* [Movement](/eadains09/kinect_physical_therapy/wiki/Movement) - class that contains all frames of an exercise read in from a file
+* [QuatFrame](/eadains09/kinect_physical_therapy/wiki/QuatFrame) - a single frame (25 joints) stored as quaternions
+* [BodyFrame](/eadains09/kinect_physical_therapy/wiki/BodyFrame) - a single frame (25 joints) stored as points
 * Joint - Deprecated, intended to be a wrapper class for a single joint
 
 ### Other
