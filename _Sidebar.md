@@ -7,4 +7,4 @@
 * [DisplayMain](/eadains09/kinect_physical_therapy/wiki/DisplayMain)
 * [DisplayPatientMenu](/eadains09/kinect_physical_therapy/wiki/DisplayPatientMenu)
 * [DisplayPhysicianMenu](/eadains09/kinect_physical_therapy/wiki/DisplayPhysicianMenu)
-* [DisplayAction](/eadains09/kinect_physical_therapy/wiki/DisplayAction)
+
