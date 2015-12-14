@@ -1,11 +1,11 @@
-* Button(ButtonSprite type, int x, int y, std::string image);
-* Button(ButtonSprite type, int w, int h, int x, int y, std::string image);
-* void setType(ButtonSprite type);
-* ButtonSprite getType();
-* void setPosition( int x, int y );
-* void render(SDL_Renderer* renderer);
-* bool isInside(SDL_Event *e);
-* void freeButton();
+* Button(ButtonSprite type, int x, int y, std::string image)
+* Button(ButtonSprite type, int w, int h, int x, int y, std::string image)
+* void setType(ButtonSprite type)
+* ButtonSprite getType()
+* void setPosition( int x, int y )
+* void render(SDL_Renderer* renderer)
+* bool isInside(SDL_Event *e)
+* void freeButton()
 * enum ButtonSprite
   * BUTTON_SPRITE_PLAY
   * BUTTON_SPRITE_RECORD
