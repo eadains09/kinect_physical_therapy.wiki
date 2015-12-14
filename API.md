@@ -4,10 +4,10 @@
 * [Controller](/eadains09/kinect_physical_therapy/wiki/Controller)
 * [DisplayBase](/eadains09/kinect_physical_therapy/wiki/DisplayBase) - Parent of all other classes starting with Display
 * [DisplayMain](/eadains09/kinect_physical_therapy/wiki/DisplayMain) - Opening menu, navigates either to DisplayPatientMenu or DisplayPhysicianMenu
-* DisplayPatientMenu
-* DisplayPhysicianMenu
-* DisplayAction - Where most of the time/code is spent, both DisplayPatientMenu and DisplayPhysicianMenu navigate here, with different settings
-* Button
+* [DisplayPatientMenu](/eadains09/kinect_physical_therapy/wiki/DisplayPatientMenu)
+* [DisplayPhysicianMenu](/eadains09/kinect_physical_therapy/wiki/DisplayPhysicianMenu)
+* [DisplayAction](/eadains09/kinect_physical_therapy/wiki/DisplayAction) - Where most of the time/code is spent, both DisplayPatientMenu and DisplayPhysicianMenu navigate here, with different settings
+* [Button](/eadains09/kinect_physical_therapy/wiki/Button)
 
 ### File IO
 * FileReader
