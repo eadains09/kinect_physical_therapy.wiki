@@ -23,3 +23,8 @@ Our project uses a Microsoft Kinect to track the patient’s movements and give 
     * Also the instructions tell you to copy the .dll file either into the project's working directory, or your system directory. In some cases I copied them into the project's working directory and therefore they are in the repository, I would suggest deleting them and adding your own, in case you are working off of a different version.
   * Add all the files from the project repository that you cloned earlier
   * Compile and run
+
+## Resources
+For more information/tutorials on setting up and using different aspects of the project I suggest these sites:
+* Kinect: [https://electroniclunch.wordpress.com/2013/01/14/kinect-tutorial-c/](https://electroniclunch.wordpress.com/2013/01/14/kinect-tutorial-c/)
+* SDL: [http://lazyfoo.net/tutorials/SDL/index.php](http://lazyfoo.net/tutorials/SDL/index.php)
