@@ -1,6 +1,6 @@
-[Home](/eadains09/kinect_physical_therapy/wiki)
+[**Home**](/eadains09/kinect_physical_therapy/wiki)
 
-[API - Reference](/eadains09/kinect_physical_therapy/wiki/API)
+[**API - Reference**](/eadains09/kinect_physical_therapy/wiki/API)
 * [BodyFrame](/eadains09/kinect_physical_therapy/wiki/BodyFrame)
 * [Button](/eadains09/kinect_physical_therapy/wiki/Button)
 * [Controller](/eadains09/kinect_physical_therapy/wiki/Controller)
