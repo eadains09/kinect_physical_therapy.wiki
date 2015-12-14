@@ -2,7 +2,7 @@
 
 ### Display Classes
 * [Controller](/eadains09/kinect_physical_therapy/wiki/Controller)
-* DisplayBase - Parent of all other classes starting with Display
+* [DisplayBase](/eadains09/kinect_physical_therapy/wiki/DisplayBase) - Parent of all other classes starting with Display
 * DisplayMain - Opening menu, navigates either to DisplayPatientMenu or DisplayPhysicianMenu
 * DisplayPatientMenu
 * DisplayPhysicianMenu
