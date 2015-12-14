@@ -4,7 +4,7 @@ Our project uses a Microsoft Kinect to track the patient’s movements and give 
 
 ## Wiki Includes:
 * Setting Up Project
-* [API](/eadains09/kinect_physical_therapy/wiki/API)
+* [API - Reference](/eadains09/kinect_physical_therapy/wiki/API)
   
 
 ## Setting Up Project
