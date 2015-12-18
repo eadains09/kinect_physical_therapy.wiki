@@ -1,10 +1,28 @@
-* FileWriter()
-* FileWriter(string fileName, string header)
-* void openBodyFrame()
-* void logTimestampMidspine(double timestamp, irr::core::vector3df midspine)
-* void logDataQuat(float x, float y, float z, float w)
-* void logDataPoint(float x, float y, float z)
-* void closeBodyFrame()
-* void closeKeyframe()
-* void closeFile()
-* void addComma()
+**FileWriter()**
+*Default Constructor
+
+**FileWriter(string fileName, string header)**
+*Constructs a FileWriter to write to a specific file
+
+**void openKeyFrame()**
+*Inserts the necessary symbols to open an element in a JSON array into which a keyframe can be placed.
+
+**void logTimestampMidspine(double timestamp, irr::core::vector3df midspine)**
+*Logs the timestamp and midSpine members of the JSON structure representing a keyframe
+
+**void logDataQuat(float x, float y, float z, float w)**
+*Writes a quaternion.
+
+**void logDataPoint(float x, float y, float z)**
+*Writes a point
+
+**void closeBodyFrame()**
+*Inserts the necessary symbols to close an element in a JSON array.
+
+**void closeKeyframe()**
+*inserts the necessary symbols to close a JSON structure representing a keyframe.
+
+**void closeFile()**
+* Closes the file
+
+**void addComma()**
