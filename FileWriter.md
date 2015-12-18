@@ -1,5 +1,7 @@
+Class that writes JSON to a file, contains the methods necessary to write out keyframes as they are currently represented.
+
 **FileWriter()**
-*Default Constructor
+* Default Constructor
 
 **FileWriter(string fileName, string header)**
 * Constructs a FileWriter to write to a specific file
