@@ -55,13 +55,13 @@ This file grew a little out of control as development went on, and should probab
 * Manages the manipulation of the display based on keyboard input.
 * Different keys do different things based on playback type.
 * Live Playback:
-* * Space Bar: captures a single keyframe
-* * D key: deletes last keyframe in the stack
-* * S key: saves the current keyframe stack to a file
-* * Backspace/Delete: loads the previous menu screen
+** Space Bar: captures a single keyframe
+** D key: deletes last keyframe in the stack
+** S key: saves the current keyframe stack to a file
+** Backspace/Delete: loads the previous menu screen
 * Recorded or Live-Recorded Playback:
-* * Space bar: pause/unpause playback
-* * Backspace/Delete: loads the previous menu screen
+** Space bar: pause/unpause playback
+** Backspace/Delete: loads the previous menu screen
 
 **virtual void handleButtonEvent(SDL_Event* e, Button *currButton)**
 * Manages the manipulation of the display based on clicks on on-screen buttons
@@ -104,15 +104,12 @@ This file grew a little out of control as development went on, and should probab
 **void loadPlaybackButtons(int yPos)**
 * Loads the buttons required for live playback screen, by adding them to a vector (initialized in DisplayBase) from which they will be rendered.
 
-
-**string getJointString(int type)**
+**virtual void close()**
+* Closes the display, freeing all memory.
 
 **bool tracking(int i)**
+* Returns a boolean based on whether or not a joint should be tracked for matching up with recorded movement.
+* Currently not tracking hands or feet.
 
-
-
-
-
-
-
-
+**string getJointString(int type)**
+* Converts Joint Type to string that can be rendered to screen for telling user what is not matching.
