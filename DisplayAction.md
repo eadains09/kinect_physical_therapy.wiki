@@ -55,13 +55,13 @@ This file grew a little out of control as development went on, and should probab
 * Manages the manipulation of the display based on keyboard input.
 * Different keys do different things based on playback type.
 * Live Playback:
-** Space Bar: captures a single keyframe
-** D key: deletes last keyframe in the stack
-** S key: saves the current keyframe stack to a file
-** Backspace/Delete: loads the previous menu screen
+  * Space Bar: captures a single keyframe
+  * D key: deletes last keyframe in the stack
+  * S key: saves the current keyframe stack to a file
+  * Backspace/Delete: loads the previous menu screen
 * Recorded or Live-Recorded Playback:
-** Space bar: pause/unpause playback
-** Backspace/Delete: loads the previous menu screen
+  * Space bar: pause/unpause playback
+  * Backspace/Delete: loads the previous menu screen
 
 **virtual void handleButtonEvent(SDL_Event* e, Button *currButton)**
 * Manages the manipulation of the display based on clicks on on-screen buttons
